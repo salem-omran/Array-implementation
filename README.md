@@ -10,8 +10,8 @@ It demonstrates how to:
 ## 🛠 Language
 - C++
 ## 📂 Files
-- `array.cpp` : contains the array implementation
+- `Array.cpp` : contains the Array implementation
 ## ▶ How to Run
 ```bash
-g++ array.cpp -o array
-./array
+g++ Array.cpp -o array
+./Array
